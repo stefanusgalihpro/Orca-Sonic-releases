@@ -31,6 +31,8 @@ Get-FileHash OrcaSonic.apk -Algorithm SHA256
 
 ## Tentang ORCA STUDIO
 
+<img src="orca-studio.svg" width="72" alt="Logo ORCA STUDIO" align="left" hspace="12">
+
 ORCA STUDIO adalah proyek iseng-iseng hasil *vibe coding* dari **Stefanus Galih**: ide, konsep, dan identitas
 aplikasinya dari Galih, kodenya dibangun bersama AI. OrcaSonic adalah karya pertamanya.
 
